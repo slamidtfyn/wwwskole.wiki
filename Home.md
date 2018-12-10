@@ -1,1 +1,1 @@
-Welcome to the wwwskole wiki!
+* Lektion 1: [Installer software](InstallerSoftware)
