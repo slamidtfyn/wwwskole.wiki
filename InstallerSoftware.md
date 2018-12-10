@@ -16,7 +16,8 @@ git --version
 ```
 
 Hver af disse kommandoer skulle gerne skrive versionen af det installerede program.
-![](https://github.com/slamidtfyn/wwwskole/images/softwareversions.png)
+
+[Billede](https://github.com/slamidtfyn/wwwskole/images/softwareversions.png)
 
 
 
