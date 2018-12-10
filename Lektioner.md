@@ -1,1 +1,1 @@
-* Lektion 1: InstallerSoftware
+* Lektion 1: [Installer software](InstallerSoftware)
