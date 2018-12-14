@@ -56,3 +56,4 @@ git commit -m "lektion 1"
 ```
 
 Der er et eksempel på lektion 2 her: https://github.com/slamidtfyn/wwwskole/tree/lektion2
+
