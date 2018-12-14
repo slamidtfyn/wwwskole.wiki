@@ -27,7 +27,7 @@ code -r .
 
 Her fortæller vi VSCode at den skal åbne igen i samme vindue med den akutelle folder. Hvis vi ikke skrev `-r` ville der åbne en ny VSCode
 
-Lav nu en ny fil i lektion2 folderen der hedder server.js. "File -> New file" eller 
+Lav nu en ny fil i lektion2 folderen der hedder server.js. "File -> New file" eller hvis du bruger Mac/Linux kan du i terminalen skrive
 
 ```sh
 touch server.js
